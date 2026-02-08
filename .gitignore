@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Environments
+.env
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Output files (generated)
+*.png
+*.csv
+*.txt
+
+# Allow committed figures and docs
+!figures/*.png
+!README.md
+!LICENSE
+!requirements.txt
+!conjoint_tasks.csv
+
+# Claude Code
+.claude/
